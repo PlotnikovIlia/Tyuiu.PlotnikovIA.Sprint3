@@ -1,0 +1,42 @@
+﻿<Solution>
+  <Folder Name="/Task0/">
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task0.V11.Lib/Tyuiu.PlotnikovIA.Sprint3.Task0.V11.Lib.csproj" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task0.V11.Test/Tyuiu.PlotnikovIA.Sprint3.Task0.V11.Test.csproj" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task0.V11/Tyuiu.PlotnikovIA.Sprint3.Task0.V11.csproj" />
+  </Folder>
+  <Folder Name="/Task1/">
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task1.V18.Lib/Tyuiu.PlotnikovIA.Sprint3.Task1.V18.Lib.csproj" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task1.V18.Test/Tyuiu.PlotnikovIA.Sprint3.Task1.V18.Test.csproj" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task1.V18/Tyuiu.PlotnikovIA.Sprint3.Task1.V18.csproj" />
+  </Folder>
+  <Folder Name="/Task2/">
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task2.V18.Lib/Tyuiu.PlotnikovIA.Sprint3.Task2.V18.Lib.csproj" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task2.V18.Test/Tyuiu.PlotnikovIA.Sprint3.Task2.V18.Test.csproj" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task2.V18/Tyuiu.PlotnikovIA.Sprint3.Task2.V18.csproj" />
+  </Folder>
+  <Folder Name="/Task3/">
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task3.V12.Lib/Tyuiu.PlotnikovIA.Sprint3.Task3.V12.Lib.csproj" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task3.V12.Test/Tyuiu.PlotnikovIA.Sprint3.Task3.V12.Test.csproj" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task3.V12/Tyuiu.PlotnikovIA.Sprint3.Task3.V12.csproj" />
+  </Folder>
+  <Folder Name="/Task4/">
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task4.V15.Lib/Tyuiu.PlotnikovIA.Sprint3.Task4.V15.Lib.csproj" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task4.V15.Test/Tyuiu.PlotnikovIA.Sprint3.Task4.V15.Test.csproj" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task4.V15/Tyuiu.PlotnikovIA.Sprint3.Task4.V15.csproj" />
+  </Folder>
+  <Folder Name="/Task5/">
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task5.V23.Lib/Tyuiu.PlotnikovIA.Sprint3.Task5.V23.Lib.csproj" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task5.V23.Test/Tyuiu.PlotnikovIA.Sprint3.Task5.V23.Test.csproj" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task5.V23/Tyuiu.PlotnikovIA.Sprint3.Task5.V23.csproj" />
+  </Folder>
+  <Folder Name="/Task6/">
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task6.V12.Lib/Tyuiu.PlotnikovIA.Sprint3.Task6.V12.Lib.csproj" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task6.V12.Test/Tyuiu.PlotnikovIA.Sprint3.Task6.V12.Test.csproj" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task6.V12/Tyuiu.PlotnikovIA.Sprint3.Task6.V12.csproj" />
+  </Folder>
+  <Folder Name="/Task7/">
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task7.V6.Lib/Tyuiu.PlotnikovIA.Sprint3.Task7.V6.Lib.csproj" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task7.V6.Test/Tyuiu.PlotnikovIA.Sprint3.Task7.V6.Test.csproj" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task7.V6/Tyuiu.PlotnikovIA.Sprint3.Task7.V6.csproj" />
+  </Folder>
+</Solution>
