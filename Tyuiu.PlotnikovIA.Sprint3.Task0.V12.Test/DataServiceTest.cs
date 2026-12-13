@@ -1,7 +1,6 @@
-﻿
-using Tyuiu.PlotnikovIA.Sprint3.Task0.V11.Lib;
+﻿using Tyuiu.PlotnikovIA.Sprint3.Task0.V12.Lib;
 
-namespace Tyuiu.PlotnikovIA.Sprint3.Task0.V11.Test
+namespace Tyuiu.PlotnikovIA.Sprint3.Task0.V12.Test
 {
     [TestClass]
     public class DataServiceTest
@@ -10,10 +9,11 @@ namespace Tyuiu.PlotnikovIA.Sprint3.Task0.V11.Test
         public void ValidExpression()
         {
             DataService ds = new DataService();
-            double res = ds.GetSumSeries(5, 1, 10);
-            
 
-            Assert.AreEqual(0.04166666666666623, res);
+            // При t = 1, startValue = 1, stopValue = 13 ожидаемый результат: 7.5
+            var res = ds.GetMultiplySeries(1, 13, 1);
+
+            Assert.AreEqual(7.5, res, 1e-3);
         }
     }
 }

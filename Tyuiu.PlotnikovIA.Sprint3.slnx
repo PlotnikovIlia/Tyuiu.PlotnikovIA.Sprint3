@@ -1,8 +1,8 @@
 ﻿<Solution>
   <Folder Name="/Task0/">
-    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task0.V11.Lib/Tyuiu.PlotnikovIA.Sprint3.Task0.V11.Lib.csproj" />
-    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task0.V11.Test/Tyuiu.PlotnikovIA.Sprint3.Task0.V11.Test.csproj" />
-    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task0.V11/Tyuiu.PlotnikovIA.Sprint3.Task0.V11.csproj" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task0.V12.Lib/Tyuiu.PlotnikovIA.Sprint3.Task0.V12.Lib.csproj" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task0.V12.Test/Tyuiu.PlotnikovIA.Sprint3.Task0.V12.Test.csproj" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task0.V12/Tyuiu.PlotnikovIA.Sprint3.Task0.V12.csproj" />
   </Folder>
   <Folder Name="/Task1/">
     <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task1.V18.Lib/Tyuiu.PlotnikovIA.Sprint3.Task1.V18.Lib.csproj" />
