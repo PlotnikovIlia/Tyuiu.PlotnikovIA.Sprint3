@@ -1,24 +1,33 @@
 ﻿using tyuiu.cources.programming.interfaces.Sprint3;
 
-namespace Tyuiu.PlotnikovIA.Sprint3.Task6.V12.Lib
+namespace Tyuiu.PlotnikovIA.Sprint3.Task6.V2.Lib
 {
-    public class DataService : ISprint3Task6V12
+    public class DataService : ISprint3Task6V2
     {
-
+        // Сигнатура под интерфейс: возвращает int
         public int GetSumTheDivisors(int startValue, int stopValue)
         {
-            var sum_all = 0;
-            for (int num = startValue; num <= stopValue; num++)
+            int totalSum = 0;
+
+            // Перебираем числа на отрезке
+            for (int i = startValue; i <= stopValue; i++)
             {
-                int sum = 0;
+                int count = 0;
 
-                for (int d = 1; d <= num; d++)
-                    if (num % d == 0)
-                        sum += d; 
+                // Ищем делители для текущего числа i
+                for (int j = 1; j <= i; j++)
+                {
+                    if (i % j == 0)
+                    {
+                        count++;
+                    }
+                }
 
-                sum_all += sum;
+                // Прибавляем количество делителей текущего числа к общей сумме
+                totalSum += count;
             }
-            return sum_all;
+
+            return totalSum;
         }
     }
 }
