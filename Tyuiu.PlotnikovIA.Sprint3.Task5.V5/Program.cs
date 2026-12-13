@@ -1,7 +1,6 @@
-﻿
-using Tyuiu.PlotnikovIA.Sprint3.Task5.V23.Lib;
+﻿using Tyuiu.PlotnikovIA.Sprint3.Task5.V5.Lib;
 
-namespace Tyuiu.PlotnikovIA.Sprint3.Task5.V23
+namespace Tyuiu.PlotnikovIA.Sprint3.Task5.V5
 {
     internal class Program
     {
@@ -12,34 +11,38 @@ namespace Tyuiu.PlotnikovIA.Sprint3.Task5.V23
             Console.Title = "Спринт #3 | Выполнил: Плотников И. А. | НТм25-1";
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #3                                                               *");
-            Console.WriteLine("* Тема: Базовые навыки работы в С#                                        *");
+            Console.WriteLine("* Тема: Вложенные циклы                                                   *");
             Console.WriteLine("* Задание #5                                                              *");
-            Console.WriteLine("* Вариант #23                                                              *");
-            Console.WriteLine("* Выполнил: Плотников Илья Алексеевич | НТм25-1                             *");
+            Console.WriteLine("* Вариант #5                                                              *");
+            Console.WriteLine("* Выполнил: Плотников Илья Алексеевич | НТм25-1                           *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
-            Console.WriteLine("* Sum[Sum[(x^k + 2)*cos(k), {k, 1, 10}], {i, 1, 3}]                       *");
+            Console.WriteLine("* Вычислить двойную сумму ряда:                                           *");
+            Console.WriteLine("* y = Сумма(i=1..3) Сумма(k=1..10) (x / sin(k))                           *");
+            Console.WriteLine("* при X=5.                                                                *");
+            Console.WriteLine("*                                                                         *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:                                                        *");
             Console.WriteLine("***************************************************************************");
 
-            var x = 2;
-            var i1 = 1;
-            var i_n = 3;
-            var k1 = 1;
-            var k_n = 10;
-            Console.WriteLine("x = "+ x);
-            Console.WriteLine("i принадлежит промежутку [" + i1 + ", " +i_n +"]");
-            Console.WriteLine("k принадлежит промежутку [" + k1 + ", " + k_n + "]");
+            int startValue1 = 1;
+            int stopValue1 = 3;
+            int startValue2 = 1;
+            int stopValue2 = 10;
+            int x = 5;
+
+            Console.WriteLine($"x = {x}");
+            Console.WriteLine($"Границы первого цикла: от {startValue1} до {stopValue1}");
+            Console.WriteLine($"Границы второго цикла: от {startValue2} до {stopValue2}");
 
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
             Console.WriteLine("***************************************************************************");
 
-            double res = ds.GetSumSumSeries(x, i1, k1, i_n, k_n);
-            Console.WriteLine(res);
+            // Передаем 5 аргументов
+            Console.WriteLine(ds.GetSumSumSeries(startValue1, stopValue1, startValue2, stopValue2, x));
 
-            Console.ReadKey();
+            Console.Read();
         }
     }
 }
