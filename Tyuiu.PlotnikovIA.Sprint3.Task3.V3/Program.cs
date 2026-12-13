@@ -1,7 +1,6 @@
-﻿
-using Tyuiu.PlotnikovIA.Sprint3.Task3.V12.Lib;
+﻿using Tyuiu.PlotnikovIA.Sprint3.Task3.V3.Lib;
 
-namespace Tyuiu.PlotnikovIA.Sprint3.Task3.V12
+namespace Tyuiu.PlotnikovIA.Sprint3.Task3.V3
 {
     internal class Program
     {
@@ -12,32 +11,34 @@ namespace Tyuiu.PlotnikovIA.Sprint3.Task3.V12
             Console.Title = "Спринт #3 | Выполнил: Плотников И. А. | НТм25-1";
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #3                                                               *");
-            Console.WriteLine("* Тема: Базовые навыки работы в С#                                        *");
+            Console.WriteLine("* Тема: Оператор цикла foreach                                            *");
             Console.WriteLine("* Задание #3                                                              *");
-            Console.WriteLine("* Вариант #12                                                             *");
-            Console.WriteLine("* Выполнил: Плотников Илья Алексеевич | НТм25-1                             *");
+            Console.WriteLine("* Вариант #3                                                              *");
+            Console.WriteLine("* Выполнил: Плотников Илья Алексеевич | НТм25-1                           *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
-            Console.WriteLine("* Используя цикл foreach подсчитать максимальное количество букв k,       *");
-            Console.WriteLine("* находящихся на соседних позициях в строке: bkkrk ckkkcs ksr             *");
-            Console.WriteLine("* выражений, которая вернет логическую последовательность                 *");
+            Console.WriteLine("* Используя цикл foreach подсчитать минимальное количество букв f,        *");
+            Console.WriteLine("* находящихся на соседних позициях в строке:                              *");
+            Console.WriteLine("* cvbmzff orffgtrr dkfvfffdr                                              *");
+            Console.WriteLine("*                                                                         *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:                                                        *");
             Console.WriteLine("***************************************************************************");
 
+            string str = "cvbmzff orffgtrr dkfvfffdr";
+            char searchChar = 'f';
 
-            var str = "bkkrk ckkkcs ksr";
-            var c = 'k';
-            Console.WriteLine("str = " + str);
-            Console.WriteLine("char = " + c);
+            Console.WriteLine("Строка: " + str);
+            Console.WriteLine("Искомый символ: " + searchChar);
 
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
             Console.WriteLine("***************************************************************************");
 
-            int res = ds.GetMaxCharCount(str, c);
-            Console.WriteLine(res);
-            Console.ReadKey();
+            int result = ds.GetMinCharCount(str, searchChar);
+            Console.WriteLine("Минимальное количество подряд идущих '" + searchChar + "': " + result);
+
+            Console.Read();
         }
     }
 }

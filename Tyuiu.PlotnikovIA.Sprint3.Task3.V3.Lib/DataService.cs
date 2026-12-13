@@ -1,24 +1,49 @@
 ﻿using tyuiu.cources.programming.interfaces.Sprint3;
 
-namespace Tyuiu.PlotnikovIA.Sprint3.Task3.V12.Lib
+namespace Tyuiu.PlotnikovIA.Sprint3.Task3.V3.Lib
 {
-    public class DataService : ISprint3Task3V12
+    public class DataService : ISprint3Task3V3
     {
-        public int GetMaxCharCount(string value, char item)
+        // Сигнатура исправлена под интерфейс: (string str, char c)
+        public int GetMinCharCount(string str, char c)
         {
-            var max = 0;
-            var temp = 0;
-            foreach (var c in value) 
-            {
-                if (c == item)
-                    temp++;
-                else
-                    temp = 0;
-                max = Math.Max(max, temp);
+            int currentCount = 0;
+            int minCount = int.MaxValue;
+            bool found = false;
 
+            // Использование цикла foreach
+            foreach (char ch in str)
+            {
+                if (ch == c)
+                {
+                    currentCount++;
+                }
+                else
+                {
+                    if (currentCount > 0)
+                    {
+                        found = true;
+                        if (currentCount < minCount)
+                        {
+                            minCount = currentCount;
+                        }
+                        currentCount = 0; // Сброс счетчика при встрече другого символа
+                    }
+                }
             }
-            return max;
-            
+
+            // Проверка на случай, если строка заканчивается на искомый символ
+            if (currentCount > 0)
+            {
+                found = true;
+                if (currentCount < minCount)
+                {
+                    minCount = currentCount;
+                }
+            }
+
+            // Если искомых символов в строке нет вообще, возвращаем 0
+            return found ? minCount : 0;
         }
     }
 }
