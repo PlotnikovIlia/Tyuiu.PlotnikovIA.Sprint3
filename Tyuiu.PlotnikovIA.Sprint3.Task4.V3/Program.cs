@@ -1,7 +1,6 @@
-﻿
-using Tyuiu.PlotnikovIA.Sprint3.Task4.V15.Lib;
+﻿using Tyuiu.PlotnikovIA.Sprint3.Task4.V3.Lib;
 
-namespace Tyuiu.PlotnikovIA.Sprint3.Task4.V15
+namespace Tyuiu.PlotnikovIA.Sprint3.Task4.V3
 {
     internal class Program
     {
@@ -12,33 +11,33 @@ namespace Tyuiu.PlotnikovIA.Sprint3.Task4.V15
             Console.Title = "Спринт #3 | Выполнил: Плотников И. А. | НТм25-1";
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #3                                                               *");
-            Console.WriteLine("* Тема: Базовые навыки работы в С#                                        *");
+            Console.WriteLine("* Тема: Операторы break и continue                                        *");
             Console.WriteLine("* Задание #4                                                              *");
-            Console.WriteLine("* Вариант #15                                                             *");
-            Console.WriteLine("* Выполнил: Плотников Илья Алексеевич | НТм25-1                             *");
+            Console.WriteLine("* Вариант #3                                                              *");
+            Console.WriteLine("* Выполнил: Плотников Илья Алексеевич | НТм25-1                           *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
-            Console.WriteLine("* На отрезке, где x принимает значения от -5 до 5, вычислить              *");
-            Console.WriteLine("* значение функции y=((sin(x)+x)/x)+0.75                                  *");
-            Console.WriteLine("* При х = 0 пропустить значение Полученные значения перемножать.          *");
+            Console.WriteLine("* На отрезке, где x принимает значения от -5 до 5, вычислить значение     *");
+            Console.WriteLine("* функции y=(cos(x)+sin(x))/x                                             *");
+            Console.WriteLine("* При х = 0 прервать цикл. Полученные значения суммировать.               *");
+            Console.WriteLine("*                                                                         *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:                                                        *");
             Console.WriteLine("***************************************************************************");
 
+            int startValue = -5;
+            int stopValue = 5;
 
-            var x1 = -5;
-            var xn = 5;
-            Console.WriteLine("x1 = " + x1);
-            Console.WriteLine("xn = " + xn);
+            Console.WriteLine($"Начало отрезка: {startValue}");
+            Console.WriteLine($"Конец отрезка: {stopValue}");
 
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
             Console.WriteLine("***************************************************************************");
 
-            double res = ds.Calculate(x1, xn);
-            Console.WriteLine(res);
-            
-            Console.ReadKey();
+            Console.WriteLine(ds.Calculate(startValue, stopValue));
+
+            Console.Read();
         }
     }
 }
