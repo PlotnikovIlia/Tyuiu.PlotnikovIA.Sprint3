@@ -4,12 +4,10 @@ namespace Tyuiu.PlotnikovIA.Sprint3.Task3.V3.Lib
 {
     public class DataService : ISprint3Task3V3
     {
-        // Сигнатура исправлена под интерфейс: (string str, char c)
         public int GetMinCharCount(string str, char c)
         {
             int currentCount = 0;
             int minCount = int.MaxValue;
-            bool found = false;
 
             // Использование цикла foreach
             foreach (char ch in str)
@@ -20,30 +18,29 @@ namespace Tyuiu.PlotnikovIA.Sprint3.Task3.V3.Lib
                 }
                 else
                 {
-                    if (currentCount > 0)
+                    // Учитываем только группы из 2 и более символов
+                    if (currentCount >= 2)
                     {
-                        found = true;
                         if (currentCount < minCount)
                         {
                             minCount = currentCount;
                         }
-                        currentCount = 0; // Сброс счетчика при встрече другого символа
                     }
+                    currentCount = 0; // Сброс счетчика
                 }
             }
 
             // Проверка на случай, если строка заканчивается на искомый символ
-            if (currentCount > 0)
+            if (currentCount >= 2)
             {
-                found = true;
                 if (currentCount < minCount)
                 {
                     minCount = currentCount;
                 }
             }
 
-            // Если искомых символов в строке нет вообще, возвращаем 0
-            return found ? minCount : 0;
+            // Если подходящих групп вообще не найдено, возвращаем 0
+            return minCount == int.MaxValue ? 0 : minCount;
         }
     }
 }
