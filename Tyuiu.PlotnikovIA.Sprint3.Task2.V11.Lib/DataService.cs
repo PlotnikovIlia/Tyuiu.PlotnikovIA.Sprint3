@@ -1,27 +1,27 @@
 ﻿using tyuiu.cources.programming.interfaces.Sprint3;
 
-namespace Tyuiu.PlotnikovIA.Sprint3.Task2.V18.Lib
+namespace Tyuiu.PlotnikovIA.Sprint3.Task2.V11.Lib
 {
-    public class DataService : ISprint3Task2V18
+    public class DataService : ISprint3Task2V11
     {
-        
-
-        public double GetMultiplySeries(int value, int startValue, int stopValue)
+        public double GetSumSeries(double x, int startValue, int stopValue)
         {
-            var k = startValue;
-            double mult = 1;
-            var cosx = Math.Cos(value);
+            double sum = 0;
+            int i = startValue;
+
+            // Использование цикла do...while
             do
             {
-                
-                var temp = Math.Pow( (double) k/8, 3);
+                // Формула: (1 / (3 + x^i))^i
+                double denominator = 3 + Math.Pow(x, i);
+                double term = Math.Pow(1.0 / denominator, i);
 
-                mult *= (cosx + temp);
-                k++;
+                sum += term;
+                i++;
+            }
+            while (i <= stopValue);
 
-            } while (k <= stopValue);
-               
-            return Math.Round(mult, 3);
+            return Math.Round(sum, 3);
         }
     }
 }
