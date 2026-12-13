@@ -1,20 +1,22 @@
 ﻿using tyuiu.cources.programming.interfaces.Sprint3;
 
-namespace Tyuiu.PlotnikovIA.Sprint3.Task1.V18.Lib
+namespace Tyuiu.PlotnikovIA.Sprint3.Task1.V16.Lib
 {
-    public class DataService : ISprint3Task1V18
+    public class DataService : ISprint3Task1V16
     {
-        public double GetSumSeries(int startValue, int stopValue)
+        public double GetSumSeries(double x, int startValue, int stopValue)
         {
-            var i = startValue;
             double sum = 0;
-            while (i <= stopValue) 
+            int i = startValue;
+
+            // Использование цикла while, как требуется в задании
+            while (i <= stopValue)
             {
-                var temp = Math.Sin(i) / 16;
-                //sum += Math.Pow(temp, 2);
-                sum += temp;
+                // Формула: x^2 * sin(i) + 1
+                sum += (x * x * Math.Sin(i)) + 1;
                 i++;
             }
+
             return Math.Round(sum, 3);
         }
     }
