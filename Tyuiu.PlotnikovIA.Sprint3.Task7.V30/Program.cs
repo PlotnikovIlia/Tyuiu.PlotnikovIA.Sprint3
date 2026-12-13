@@ -1,7 +1,6 @@
-﻿
-using Tyuiu.PlotnikovIA.Sprint3.Task7.V6.Lib;
+﻿using Tyuiu.PlotnikovIA.Sprint3.Task7.V30.Lib;
 
-namespace Tyuiu.PlotnikovIA.Sprint3.Task7.V6
+namespace Tyuiu.PlotnikovIA.Sprint3.Task7.V30
 {
     internal class Program
     {
@@ -12,38 +11,50 @@ namespace Tyuiu.PlotnikovIA.Sprint3.Task7.V6
             Console.Title = "Спринт #3 | Выполнил: Плотников И. А. | НТм25-1";
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #3                                                               *");
-            Console.WriteLine("* Тема: Базовые навыки работы в С#                                        *");
+            Console.WriteLine("* Тема: Табулирование функции                                             *");
             Console.WriteLine("* Задание #7                                                              *");
-            Console.WriteLine("* Вариант #6                                                              *");
-            Console.WriteLine("* Выполнил: Плотников Илья Алексеевич | НТм25-1                             *");
+            Console.WriteLine("* Вариант #30                                                             *");
+            Console.WriteLine("* Выполнил: Плотников Илья Алексеевич | НТм25-1                           *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
-            Console.WriteLine("* 3cosx/(4x-1/2) + sinx -5x - 2 на [-5,5]                                 *");
+            Console.WriteLine("* Вывести таблицу значений функции F(x) = (5x + 2,5) / (sin(x) + 2) + 2x + 2*");
+            Console.WriteLine("* на отрезке [-5; 5] с шагом 1.                                           *");
+            Console.WriteLine("* Проверить деление на ноль. Округлить до двух знаков после запятой.      *");
+            Console.WriteLine("* Значения занести в массив!                                              *");
+            Console.WriteLine("*                                                                         *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:                                                        *");
             Console.WriteLine("***************************************************************************");
 
+            int startValue = -5;
+            int stopValue = 5;
 
-            var startValue = -5;
-            var stopValue = 5;
-            double[] valueArray = ds.GetMassFunction(startValue, stopValue);
-            int len = valueArray.Length;
+            Console.WriteLine($"Начало отрезка: {startValue}");
+            Console.WriteLine($"Конец отрезка: {stopValue}");
+            Console.WriteLine($"Шаг: 1");
 
-            Console.WriteLine("startValue = " + startValue);
-            Console.WriteLine("stopValue = " + stopValue);
+            Console.WriteLine("***************************************************************************");
+            Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
+            Console.WriteLine("***************************************************************************");
 
-            Console.WriteLine("+-------------------------------+");
-            Console.WriteLine("|\tX\t|\tf(x)\t|");
-            Console.WriteLine("+-------------------------------+");
+            // Получаем массив значений
+            double[] result = ds.GetMassFunction(startValue, stopValue);
 
-            for (int i = 0; i < len; i++)
+            // Выводим таблицу значений
+            Console.WriteLine("+-------+--------+");
+            Console.WriteLine("|   X   |  F(X)  |");
+            Console.WriteLine("+-------+--------+");
+
+            int index = 0;
+            for (int x = startValue; x <= stopValue; x++)
             {
-                Console.WriteLine("|{0,8:d}\t|\t{1, 5:f2}\t|", startValue, valueArray[i]);
-                startValue++;
+                // Форматируем вывод для ровной таблицы
+                Console.WriteLine($"| {x,5} | {result[index],6} |");
+                index++;
             }
+            Console.WriteLine("+-------+--------+");
 
-            Console.WriteLine("+-------------------------------+");
-            Console.ReadKey();
+            Console.Read();
         }
     }
 }

@@ -35,8 +35,8 @@
     <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task6.V2/Tyuiu.PlotnikovIA.Sprint3.Task6.V2.csproj" />
   </Folder>
   <Folder Name="/Task7/">
-    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task7.V6.Lib/Tyuiu.PlotnikovIA.Sprint3.Task7.V6.Lib.csproj" />
-    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task7.V6.Test/Tyuiu.PlotnikovIA.Sprint3.Task7.V6.Test.csproj" />
-    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task7.V6/Tyuiu.PlotnikovIA.Sprint3.Task7.V6.csproj" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task7.V30.Lib/Tyuiu.PlotnikovIA.Sprint3.Task7.V30.Lib.csproj" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task7.V30.Test/Tyuiu.PlotnikovIA.Sprint3.Task7.V30.Test.csproj" />
+    <Project Path="Tyuiu.PlotnikovIA.Sprint3.Task7.V30/Tyuiu.PlotnikovIA.Sprint3.Task7.V30.csproj" />
   </Folder>
 </Solution>
