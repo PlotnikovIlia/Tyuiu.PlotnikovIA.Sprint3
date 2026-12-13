@@ -4,7 +4,7 @@ namespace Tyuiu.PlotnikovIA.Sprint3.Task2.V11.Lib
 {
     public class DataService : ISprint3Task2V11
     {
-        public double GetSumSeries(double x, int startValue, int stopValue)
+        public double GetSumSumSeries(double x, int startValue, int stopValue)
         {
             double sum = 0;
             int i = startValue;
